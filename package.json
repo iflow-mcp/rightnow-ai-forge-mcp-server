@@ -1,6 +1,6 @@
 {
   "name": "@rightnow/forge-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Forge GPU kernel optimization — generate and optimize Triton/CUDA kernels on real H100/A100 GPUs from any AI coding agent",
   "type": "module",
   "main": "dist/index.js",
@@ -58,6 +58,7 @@
   "bugs": {
     "url": "https://github.com/RightNow-AI/forge-mcp-server/issues"
   },
+  "mcpName": "io.github.RightNow-AI/forge-mcp-server",
   "author": "RightNow AI <hello@rightnowai.co> (https://rightnowai.co)",
   "license": "MIT"
 }

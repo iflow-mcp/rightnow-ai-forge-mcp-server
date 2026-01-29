@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RightNow-AI/forge-mcp-server",
+  "description": "Turn PyTorch into fast CUDA/Triton kernels on real datacenter GPUs with up to 14x speedup.",
+  "repository": {
+    "url": "https://github.com/RightNow-AI/forge-mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@rightnow/forge-mcp-server",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
