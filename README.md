@@ -76,8 +76,16 @@ All optimization and benchmarking runs on datacenter-grade hardware:
 
 ### Claude Code
 
+**macOS / Linux:**
+
 ```bash
 claude mcp add forge-mcp -- npx -y @rightnow/forge-mcp-server
+```
+
+**Windows:**
+
+```bash
+claude mcp add forge-mcp -- cmd /c npx -y @rightnow/forge-mcp-server
 ```
 
 ### Claude Desktop
@@ -106,8 +114,8 @@ Add to your `claude_desktop_config.json`:
 {
   "mcpServers": {
     "forge": {
-      "command": "npx",
-      "args": ["-y", "@rightnow/forge-mcp-server"]
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@rightnow/forge-mcp-server"]
     }
   }
 }
@@ -129,6 +137,8 @@ Add to your `.vscode/mcp.json` (workspace) or user settings:
 }
 ```
 
+> **Windows:** Use `"command": "cmd"` with `"args": ["/c", "npx", "-y", "@rightnow/forge-mcp-server"]`
+
 ### Cursor
 
 Add to your Cursor MCP settings (`~/.cursor/mcp.json`):
@@ -144,6 +154,8 @@ Add to your Cursor MCP settings (`~/.cursor/mcp.json`):
 }
 ```
 
+> **Windows:** Use `"command": "cmd"` with `"args": ["/c", "npx", "-y", "@rightnow/forge-mcp-server"]`
+
 ### Windsurf
 
 Add to your Windsurf MCP configuration:
@@ -158,6 +170,8 @@ Add to your Windsurf MCP configuration:
   }
 }
 ```
+
+> **Windows:** Use `"command": "cmd"` with `"args": ["/c", "npx", "-y", "@rightnow/forge-mcp-server"]`
 
 ### OpenCode
 
