@@ -1,11 +1,11 @@
 {
-  "name": "@rightnow/forge-mcp-server",
+  "name": "@iflow-mcp/rightnow-ai-forge-mcp-server",
   "version": "1.0.2",
   "description": "MCP server for Forge GPU kernel optimization — generate and optimize Triton/CUDA kernels on real H100/A100 GPUs from any AI coding agent",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "forge-mcp-server": "dist/index.js"
+    "iflow-mcp-rightnow-ai-forge-mcp-server": "dist/index.js"
   },
   "scripts": {
     "build": "tsup",
